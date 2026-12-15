@@ -4,8 +4,8 @@
 Checks:
 - skills/<name>/SKILL.md exists, has frontmatter with name + description
 - frontmatter name matches the folder name
-- no duplicate skill names, exactly 100 skills
-- skills.json lists exactly the same 100 skills with matching categories
+- no duplicate skill names, at least 100 skills
+- skills.json lists exactly the same skills with matching categories
 - no skill name collides with a reserved/invalid pattern
 
 Usage: python3 scripts/validate.py
