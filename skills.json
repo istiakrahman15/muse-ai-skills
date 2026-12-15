@@ -798,5 +798,21 @@
     "path": "skills/system-design-interview",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/system-design-interview",
     "license": "MIT"
+  },
+  {
+    "name": "vite-pro",
+    "description": "Build and optimize with Vite: dev server, plugins, library mode, env handling, code splitting, and production tuning. Use when developing or deploying Vite-based apps.",
+    "category": "web-development",
+    "path": "skills/vite-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/vite-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "react-query-pro",
+    "description": "Manage server state with TanStack Query: queries, mutations, caching, invalidation, optimistic updates, and pagination. Use when fetching/mutating remote data in React.",
+    "category": "web-development",
+    "path": "skills/react-query-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/react-query-pro",
+    "license": "MIT"
   }
 ]
