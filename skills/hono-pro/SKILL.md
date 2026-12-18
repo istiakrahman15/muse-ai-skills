@@ -1,6 +1,6 @@
 ---
 name: hono-pro
-description: Build fast edge-ready APIs with Hono: routing, middleware, validation, RPC client, and deployment to Cloudflare Workers, Bun, Deno, or Node. Use when building or reviewing a Hono app.
+description: "Build fast edge-ready APIs with Hono: routing, middleware, validation, RPC client, and deployment to Cloudflare Workers, Bun, Deno, or Node. Use when building or reviewing a Hono app."
 category: web-development
 ---
 
