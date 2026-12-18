@@ -830,5 +830,21 @@
     "path": "skills/ai-sdk-ui",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-sdk-ui",
     "license": "MIT"
+  },
+  {
+    "name": "shadcn-ui",
+    "description": "Build with shadcn/ui: component copying, theming, customization, and composition patterns. Use when using shadcn-style accessible components in React.",
+    "category": "web-development",
+    "path": "skills/shadcn-ui",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/shadcn-ui",
+    "license": "MIT"
+  },
+  {
+    "name": "zustand-pro",
+    "description": "Manage client state with Zustand: stores, slices, selectors, middleware, and async actions. Use for lightweight React state without boilerplate.",
+    "category": "web-development",
+    "path": "skills/zustand-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/zustand-pro",
+    "license": "MIT"
   }
 ]
