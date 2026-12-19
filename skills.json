@@ -854,5 +854,29 @@
     "path": "skills/hono-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "react-hook-form-pro",
+    "description": "Build performant React forms with React Hook Form: validation, controlled inputs, dynamic fields, and error UX. Use when forms need speed and clean validation.",
+    "category": "web-development",
+    "path": "skills/react-hook-form-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/react-hook-form-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "framer-motion-pro",
+    "description": "Animate React with Framer Motion (Motion): gestures, layout animations, variants, scroll-linked motion, and exit transitions. Use when adding production-grade UI animation.",
+    "category": "web-development",
+    "path": "skills/framer-motion-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/framer-motion-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "zod-pro",
+    "description": "Validate and parse data with Zod: schemas, inference, transforms, refinements, error handling, and JSON Schema conversion. Use when defining runtime validation in TypeScript.",
+    "category": "web-development",
+    "path": "skills/zod-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
