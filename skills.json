@@ -878,5 +878,29 @@
     "path": "skills/zod-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "playwright-pro",
+    "description": "Test web apps end to end with Playwright: locators, auto-waiting, network mocking, tracing, and CI. Use when writing or debugging browser tests.",
+    "category": "web-development",
+    "path": "skills/playwright-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "trpc-pro",
+    "description": "Build end-to-end typesafe APIs with tRPC: routers, procedures, input validation, context, and React Query integration. Use when a TypeScript client and server share a repo.",
+    "category": "web-development",
+    "path": "skills/trpc-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "react-native-pro",
+    "description": "Build cross-platform mobile apps with React Native and Expo: navigation, native modules, performance, and store release. Use when shipping one codebase to iOS and Android.",
+    "category": "web-development",
+    "path": "skills/react-native-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
