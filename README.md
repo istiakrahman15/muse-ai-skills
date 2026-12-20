@@ -1,11 +1,11 @@
 # Muse AI Skills
 
-110+ curated **Muse AI skills** for Meta's Muse AI assistant — the most useful skills in one place, installable in 30 seconds. No 2,000-skill maze, no dead skills, just the Muse AI skills developers and everyday users actually ask for. New skills are added every 2 days.
+113+ curated **Muse AI skills** for Meta's Muse AI assistant — the most useful skills in one place, installable in 30 seconds. No 2,000-skill maze, no dead skills, just the Muse AI skills developers and everyday users actually ask for. New skills are added every 2 days.
 
 [![License: MIT](https://img.shields.io/github/license/istiakrahman15/muse-ai-skills?style=flat-square&color=yellow)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/istiakrahman15/muse-ai-skills?style=flat-square&logo=github)](https://github.com/istiakrahman15/muse-ai-skills/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/istiakrahman15/muse-ai-skills?style=flat-square&logo=github)](https://github.com/istiakrahman15/muse-ai-skills/network/members)
-[![Skills](https://img.shields.io/badge/Skills-110+-blue?style=flat-square)](skills.json)
+[![Skills](https://img.shields.io/badge/Skills-113+-blue?style=flat-square)](skills.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Last Commit](https://img.shields.io/github/last-commit/istiakrahman15/muse-ai-skills?style=flat-square)](https://github.com/istiakrahman15/muse-ai-skills/commits/main)
 [![Support Me](https://img.shields.io/badge/Support-Me-FF6B35?style=flat-square&logo=heart&logoColor=white)](https://www.supportkori.com/istiakrahman15)
@@ -49,11 +49,11 @@ python3 install.py --dry-run     # preview without installing
 
 Open `skills/<name>/SKILL.md` on GitHub, paste its content into a chat with Muse, and add: *"Please use this skill whenever I ask about \<topic\>. Remember it for our future conversations."*
 
-## What's inside — 110+ Muse AI skills, 10 categories
+## What's inside — 113+ Muse AI skills, 10 categories
 
 | Category | Skills | Examples |
 |---|---|---|
-| Web Development | 19 | nextjs-pro, react-pro, tailwind-pro, typescript-pro, javascript-pro, vite-pro, react-query-pro, astro-pro, shadcn-ui, zustand-pro, hono-pro, react-hook-form-pro, framer-motion-pro, zod-pro |
+| Web Development | 22 | nextjs-pro, react-pro, tailwind-pro, typescript-pro, javascript-pro, vite-pro, react-query-pro, astro-pro, shadcn-ui, zustand-pro, hono-pro, react-hook-form-pro, framer-motion-pro, zod-pro, playwright-pro, trpc-pro, react-native-pro |
 | Backend & APIs | 10 | nodejs-pro, express-pro, supabase-pro, auth-pro, graphql-pro |
 | AI & Agents | 11 | ai-agents-pro, agents-pro, rag-pro, mcp-builder, langchain-pro, ai-sdk-ui |
 | GitHub & DevOps | 10 | github-pro, github-actions-pro, git-pro, vercel-pro, docker-pro |
@@ -64,7 +64,7 @@ Open `skills/<name>/SKILL.md` on GitHub, paste its content into a chat with Muse
 | Data & Security | 10 | sql-pro, mongodb-pro, owasp-security, secrets-manager, devsecops-pro |
 | Career & Learning | 10 | resume-writer, interview-coach, portfolio-builder, career-coach |
 
-The pack started at 100 skills and grows by 2 new skills every 2 days — now 110 skills and counting. The full machine-readable list is [`skills.json`](skills.json). Every skill lives in `skills/<name>/SKILL.md` with `name` + `description` frontmatter, in the open Agent Skills format — so the same files work in any assistant that supports it.
+The pack started at 100 skills and grows by 2 new skills every 2 days — now 113 skills and counting. The full machine-readable list is [`skills.json`](skills.json). Every skill lives in `skills/<name>/SKILL.md` with `name` + `description` frontmatter, in the open Agent Skills format — so the same files work in any assistant that supports it.
 
 Start with [`getting-started-with-muse-skills`](skills/getting-started-with-muse-skills/SKILL.md) if you are new to Muse AI skills.
 
