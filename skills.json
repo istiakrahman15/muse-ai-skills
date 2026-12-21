@@ -902,5 +902,29 @@
     "path": "skills/react-native-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "vue-pro",
+    "description": "Idiomatic Vue 3: Composition API, reactivity, component design, Pinia state, and performance. Use when writing, reviewing, or structuring Vue applications.",
+    "category": "web-development",
+    "path": "skills/vue-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/vue-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "svelte-pro",
+    "description": "Idiomatic Svelte: runes reactivity, component design, SvelteKit routing/data loading, and performance. Use when writing, reviewing, or structuring Svelte apps.",
+    "category": "web-development",
+    "path": "skills/svelte-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/svelte-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "nestjs-pro",
+    "description": "Build production NestJS APIs: modules, dependency injection, guards, pipes, validation, and testing. Use when writing, reviewing, or structuring a NestJS backend.",
+    "category": "backend-and-apis",
+    "path": "skills/nestjs-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
