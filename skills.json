@@ -926,5 +926,29 @@
     "path": "skills/nestjs-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "python-pro",
+    "description": "Write production Python: typing, packaging, async, testing, and performance. Use when writing, reviewing, or debugging Python code, scripts, or APIs.",
+    "category": "backend-and-apis",
+    "path": "skills/python-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "flutter-pro",
+    "description": "Build production Flutter apps: widget architecture, state management, navigation, and platform builds. Use when writing, reviewing, or debugging Flutter/Dart code.",
+    "category": "web-development",
+    "path": "skills/flutter-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "kubernetes-pro",
+    "description": "Run production Kubernetes: workloads, services, ingress, config, and troubleshooting. Use when writing manifests, Helm charts, or debugging a cluster.",
+    "category": "github-and-devops",
+    "path": "skills/kubernetes-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
