@@ -950,5 +950,29 @@
     "path": "skills/kubernetes-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "cloudflare-pro",
+    "description": "Cloudflare guidance \u2014 DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning.",
+    "category": "github-and-devops",
+    "path": "skills/cloudflare-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cloudflare-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "php-pro",
+    "description": "Idiomatic modern PHP: Composer autoloading, strict types, OOP/domain modeling, Laravel/Symfony patterns, and testing. Use when writing, reviewing, or structuring PHP applications.",
+    "category": "backend-and-apis",
+    "path": "skills/php-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/php-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "rust-pro",
+    "description": "Write idiomatic Rust: ownership and borrowing, error handling with Result, Cargo workspaces, async with Tokio, and testing. Use when writing, reviewing, or debugging Rust code, CLIs, or services.",
+    "category": "backend-and-apis",
+    "path": "skills/rust-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
