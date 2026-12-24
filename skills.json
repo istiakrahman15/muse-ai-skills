@@ -974,5 +974,29 @@
     "path": "skills/rust-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "go-pro",
+    "description": "Write idiomatic Go: goroutines and channels, error wrapping, modules, net/http services, and testing. Use when writing, reviewing, or debugging Go code, CLIs, or APIs.",
+    "category": "backend-and-apis",
+    "path": "skills/go-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "kotlin-pro",
+    "description": "Build idiomatic Kotlin and Android apps: null safety, coroutines and Flow, Compose UI, and clean architecture. Use when writing, reviewing, or debugging Kotlin or Android code.",
+    "category": "web-development",
+    "path": "skills/kotlin-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "terraform-pro",
+    "description": "Manage infrastructure with Terraform safely: modules, remote state and locking, plan review, and drift control. Use when writing, reviewing, or debugging Terraform/OpenTofu configurations.",
+    "category": "github-and-devops",
+    "path": "skills/terraform-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
