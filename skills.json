@@ -81,7 +81,7 @@
   },
   {
     "name": "nodejs-pro",
-    "description": "Production-grade Node.js guidance \u2014 event loop, modules, tooling, debugging, and deployment best practices.",
+    "description": "Production-grade Node.js guidance — event loop, modules, tooling, debugging, and deployment best practices.",
     "category": "backend-and-apis",
     "path": "skills/nodejs-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/nodejs-pro",
@@ -89,7 +89,7 @@
   },
   {
     "name": "express-pro",
-    "description": "Express.js API guidance \u2014 routing, middleware architecture, error handling, security hardening, and production setup.",
+    "description": "Express.js API guidance — routing, middleware architecture, error handling, security hardening, and production setup.",
     "category": "backend-and-apis",
     "path": "skills/express-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/express-pro",
@@ -97,7 +97,7 @@
   },
   {
     "name": "supabase-pro",
-    "description": "Supabase backend development \u2014 Postgres, Auth, Storage, and Row Level Security \u2014 use when building on Supabase.",
+    "description": "Supabase backend development — Postgres, Auth, Storage, and Row Level Security — use when building on Supabase.",
     "category": "backend-and-apis",
     "path": "skills/supabase-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/supabase-pro",
@@ -121,7 +121,7 @@
   },
   {
     "name": "rest-api-pro",
-    "description": "REST API design guidance \u2014 resource modeling, versioning, pagination, auth, error formats, and documentation.",
+    "description": "REST API design guidance — resource modeling, versioning, pagination, auth, error formats, and documentation.",
     "category": "backend-and-apis",
     "path": "skills/rest-api-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/rest-api-pro",
@@ -129,7 +129,7 @@
   },
   {
     "name": "graphql-pro",
-    "description": "GraphQL API guidance \u2014 schema design, resolvers, DataLoader, pagination, auth, and production operations.",
+    "description": "GraphQL API guidance — schema design, resolvers, DataLoader, pagination, auth, and production operations.",
     "category": "backend-and-apis",
     "path": "skills/graphql-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/graphql-pro",
@@ -137,7 +137,7 @@
   },
   {
     "name": "postgres-pro",
-    "description": "Deep PostgreSQL know-how \u2014 indexing, tuning, JSONB, and administration \u2014 use when working with or troubleshooting Postgres.",
+    "description": "Deep PostgreSQL know-how — indexing, tuning, JSONB, and administration — use when working with or troubleshooting Postgres.",
     "category": "backend-and-apis",
     "path": "skills/postgres-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/postgres-pro",
@@ -145,7 +145,7 @@
   },
   {
     "name": "prisma-pro",
-    "description": "Prisma ORM mastery \u2014 schema design, migrations, and query optimization \u2014 use when building with Prisma.",
+    "description": "Prisma ORM mastery — schema design, migrations, and query optimization — use when building with Prisma.",
     "category": "backend-and-apis",
     "path": "skills/prisma-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/prisma-pro",
@@ -153,7 +153,7 @@
   },
   {
     "name": "drizzle-pro",
-    "description": "Drizzle ORM guidance \u2014 schema-as-code, relational queries, migrations, and SQL-first TypeScript data access.",
+    "description": "Drizzle ORM guidance — schema-as-code, relational queries, migrations, and SQL-first TypeScript data access.",
     "category": "backend-and-apis",
     "path": "skills/drizzle-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/drizzle-pro",
@@ -169,7 +169,7 @@
   },
   {
     "name": "agents-pro",
-    "description": "AI agent guidance \u2014 agent architecture, tool design, planning loops, guardrails, evaluation, and production agents.",
+    "description": "AI agent guidance — agent architecture, tool design, planning loops, guardrails, evaluation, and production agents.",
     "category": "ai-and-agents",
     "path": "skills/agents-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/agents-pro",
@@ -177,7 +177,7 @@
   },
   {
     "name": "ai-chatbot-builder",
-    "description": "Build AI chatbots end to end \u2014 conversation design, persona, retrieval grounding, escalation, and deployment. Use when creating a chatbot for support, sales, or internal assistance.",
+    "description": "Build AI chatbots end to end — conversation design, persona, retrieval grounding, escalation, and deployment. Use when creating a chatbot for support, sales, or internal assistance.",
     "category": "ai-and-agents",
     "path": "skills/ai-chatbot-builder",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-chatbot-builder",
@@ -185,7 +185,7 @@
   },
   {
     "name": "ai-engineer",
-    "description": "Ship AI features to production \u2014 model selection, evals, latency/cost optimization, guardrails, monitoring, and iteration loops. Use when turning an LLM prototype into a reliable product feature.",
+    "description": "Ship AI features to production — model selection, evals, latency/cost optimization, guardrails, monitoring, and iteration loops. Use when turning an LLM prototype into a reliable product feature.",
     "category": "ai-and-agents",
     "path": "skills/ai-engineer",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-engineer",
@@ -193,7 +193,7 @@
   },
   {
     "name": "prompt-engineering-pro",
-    "description": "Prompt engineering guidance \u2014 system prompts, few-shot, chain-of-thought, structured output, and evaluation-driven iteration.",
+    "description": "Prompt engineering guidance — system prompts, few-shot, chain-of-thought, structured output, and evaluation-driven iteration.",
     "category": "ai-and-agents",
     "path": "skills/prompt-engineering-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/prompt-engineering-pro",
@@ -201,7 +201,7 @@
   },
   {
     "name": "rag-pro",
-    "description": "RAG guidance \u2014 chunking, retrieval tuning, hybrid search, reranking, citations, evaluation, and production RAG.",
+    "description": "RAG guidance — chunking, retrieval tuning, hybrid search, reranking, citations, evaluation, and production RAG.",
     "category": "ai-and-agents",
     "path": "skills/rag-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/rag-pro",
@@ -217,7 +217,7 @@
   },
   {
     "name": "langchain-pro",
-    "description": "LangChain guidance \u2014 chains, agents, tools, RAG pipelines, LangGraph, evaluation, and production hardening.",
+    "description": "LangChain guidance — chains, agents, tools, RAG pipelines, LangGraph, evaluation, and production hardening.",
     "category": "ai-and-agents",
     "path": "skills/langchain-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/langchain-pro",
@@ -233,7 +233,7 @@
   },
   {
     "name": "ai-safety",
-    "description": "Practice AI safety across the lifecycle \u2014 risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
+    "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
     "category": "ai-and-agents",
     "path": "skills/ai-safety",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-safety",
@@ -249,7 +249,7 @@
   },
   {
     "name": "github-actions-pro",
-    "description": "GitHub Actions guidance \u2014 workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD.",
+    "description": "GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD.",
     "category": "github-and-devops",
     "path": "skills/github-actions-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/github-actions-pro",
@@ -257,7 +257,7 @@
   },
   {
     "name": "git-pro",
-    "description": "Advanced Git \u2014 rebasing, history surgery, bisecting, and recovery \u2014 use when Git gets complicated or things go wrong.",
+    "description": "Advanced Git — rebasing, history surgery, bisecting, and recovery — use when Git gets complicated or things go wrong.",
     "category": "github-and-devops",
     "path": "skills/git-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/git-pro",
@@ -265,7 +265,7 @@
   },
   {
     "name": "vercel-pro",
-    "description": "Vercel guidance \u2014 deployments, edge/serverless functions, ISR, preview environments, analytics, and cost control.",
+    "description": "Vercel guidance — deployments, edge/serverless functions, ISR, preview environments, analytics, and cost control.",
     "category": "github-and-devops",
     "path": "skills/vercel-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/vercel-pro",
@@ -273,7 +273,7 @@
   },
   {
     "name": "docker-pro",
-    "description": "Docker guidance \u2014 Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security.",
+    "description": "Docker guidance — Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security.",
     "category": "github-and-devops",
     "path": "skills/docker-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/docker-pro",
@@ -297,7 +297,7 @@
   },
   {
     "name": "debugging-pro",
-    "description": "Systematic debugging: reproduce, isolate, hypothesize, verify \u2014 with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident.",
+    "description": "Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, flaky failure, or production incident.",
     "category": "github-and-devops",
     "path": "skills/debugging-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/debugging-pro",
@@ -409,7 +409,7 @@
   },
   {
     "name": "budget-checkin",
-    "description": "Run a monthly money check-in with an AI assistant: categorize spending, spot leaks, set one savings target, and view it through the 50/30/20 lens \u2014 judgment-free. Use once a month to stay aware of where your money goes. General educational information, not financial advice.",
+    "description": "Run a monthly money check-in with an AI assistant: categorize spending, spot leaks, set one savings target, and view it through the 50/30/20 lens — judgment-free. Use once a month to stay aware of where your money goes. General educational information, not financial advice.",
     "category": "everyday-assistant",
     "path": "skills/budget-checkin",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/budget-checkin",
@@ -481,7 +481,7 @@
   },
   {
     "name": "seo-specialist",
-    "description": "Execute technical and strategic SEO \u2014 audits, keyword strategy, link building, and sustainable organic growth.",
+    "description": "Execute technical and strategic SEO — audits, keyword strategy, link building, and sustainable organic growth.",
     "category": "business-and-marketing",
     "path": "skills/seo-specialist",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/seo-specialist",
@@ -489,7 +489,7 @@
   },
   {
     "name": "seo-content-writer",
-    "description": "Write search-optimized content that ranks \u2014 briefs, outlines, drafts, and on-page optimization for articles and landing pages.",
+    "description": "Write search-optimized content that ranks — briefs, outlines, drafts, and on-page optimization for articles and landing pages.",
     "category": "business-and-marketing",
     "path": "skills/seo-content-writer",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/seo-content-writer",
@@ -497,7 +497,7 @@
   },
   {
     "name": "content-strategist",
-    "description": "Design content strategies \u2014 audience research, pillar topics, editorial calendars, and measurement frameworks that tie content to revenue.",
+    "description": "Design content strategies — audience research, pillar topics, editorial calendars, and measurement frameworks that tie content to revenue.",
     "category": "business-and-marketing",
     "path": "skills/content-strategist",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/content-strategist",
@@ -505,7 +505,7 @@
   },
   {
     "name": "copywriter",
-    "description": "Write persuasive copy for ads, landing pages, emails, and more \u2014 headlines, hooks, and calls-to-action that convert.",
+    "description": "Write persuasive copy for ads, landing pages, emails, and more — headlines, hooks, and calls-to-action that convert.",
     "category": "business-and-marketing",
     "path": "skills/copywriter",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/copywriter",
@@ -513,7 +513,7 @@
   },
   {
     "name": "email-marketer",
-    "description": "Run email marketing end-to-end \u2014 list building, campaigns, automation flows, deliverability, and performance optimization.",
+    "description": "Run email marketing end-to-end — list building, campaigns, automation flows, deliverability, and performance optimization.",
     "category": "business-and-marketing",
     "path": "skills/email-marketer",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/email-marketer",
@@ -521,7 +521,7 @@
   },
   {
     "name": "social-media-manager",
-    "description": "Plan, create, and manage social media presence \u2014 content calendars, platform strategy, engagement, and performance reporting.",
+    "description": "Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and performance reporting.",
     "category": "business-and-marketing",
     "path": "skills/social-media-manager",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/social-media-manager",
@@ -529,7 +529,7 @@
   },
   {
     "name": "growth-hacker",
-    "description": "Run growth experiments \u2014 acquisition loops, activation, retention, and referral systems driven by rapid testing.",
+    "description": "Run growth experiments — acquisition loops, activation, retention, and referral systems driven by rapid testing.",
     "category": "business-and-marketing",
     "path": "skills/growth-hacker",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/growth-hacker",
@@ -537,7 +537,7 @@
   },
   {
     "name": "business-plan-writer",
-    "description": "Write complete business plans \u2014 executive summary, market analysis, financials, and investor-ready narratives.",
+    "description": "Write complete business plans — executive summary, market analysis, financials, and investor-ready narratives.",
     "category": "business-and-marketing",
     "path": "skills/business-plan-writer",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/business-plan-writer",
@@ -545,7 +545,7 @@
   },
   {
     "name": "startup-advisor",
-    "description": "Advise early-stage startups \u2014 idea validation, founder decisions, fundraising strategy, and avoiding common failure modes.",
+    "description": "Advise early-stage startups — idea validation, founder decisions, fundraising strategy, and avoiding common failure modes.",
     "category": "business-and-marketing",
     "path": "skills/startup-advisor",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/startup-advisor",
@@ -553,7 +553,7 @@
   },
   {
     "name": "community-manager",
-    "description": "Build and manage brand communities \u2014 engagement strategy, moderation, advocacy programs, and community-led growth.",
+    "description": "Build and manage brand communities — engagement strategy, moderation, advocacy programs, and community-led growth.",
     "category": "business-and-marketing",
     "path": "skills/community-manager",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/community-manager",
@@ -641,7 +641,7 @@
   },
   {
     "name": "sql-pro",
-    "description": "Expert SQL patterns for complex queries, optimization, and cross-database portability \u2014 use when writing, tuning, or debugging SQL.",
+    "description": "Expert SQL patterns for complex queries, optimization, and cross-database portability — use when writing, tuning, or debugging SQL.",
     "category": "data-and-security",
     "path": "skills/sql-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/sql-pro",
@@ -649,7 +649,7 @@
   },
   {
     "name": "mongodb-pro",
-    "description": "MongoDB modeling, aggregation pipelines, and operations \u2014 use when designing schemas or tuning Mongo queries.",
+    "description": "MongoDB modeling, aggregation pipelines, and operations — use when designing schemas or tuning Mongo queries.",
     "category": "data-and-security",
     "path": "skills/mongodb-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mongodb-pro",
@@ -657,7 +657,7 @@
   },
   {
     "name": "redis-pro",
-    "description": "Redis data structures, caching strategies, and production operations \u2014 use when adding caching, queues, or rate limiting with Redis.",
+    "description": "Redis data structures, caching strategies, and production operations — use when adding caching, queues, or rate limiting with Redis.",
     "category": "data-and-security",
     "path": "skills/redis-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/redis-pro",
@@ -673,7 +673,7 @@
   },
   {
     "name": "secrets-manager",
-    "description": "Design secrets management \u2014 vaulting, rotation, least-privilege access, and eliminating hardcoded credentials.",
+    "description": "Design secrets management — vaulting, rotation, least-privilege access, and eliminating hardcoded credentials.",
     "category": "data-and-security",
     "path": "skills/secrets-manager",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/secrets-manager",
@@ -681,7 +681,7 @@
   },
   {
     "name": "password-auditor",
-    "description": "Audit password hygiene and authentication controls \u2014 policy design, credential exposure checks, and migration to modern auth.",
+    "description": "Audit password hygiene and authentication controls — policy design, credential exposure checks, and migration to modern auth.",
     "category": "data-and-security",
     "path": "skills/password-auditor",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/password-auditor",
@@ -697,7 +697,7 @@
   },
   {
     "name": "incident-responder",
-    "description": "Lead security incident response end to end \u2014 preparation, detection, containment, eradication, recovery, and lessons learned.",
+    "description": "Lead security incident response end to end — preparation, detection, containment, eradication, recovery, and lessons learned.",
     "category": "data-and-security",
     "path": "skills/incident-responder",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/incident-responder",
@@ -713,7 +713,7 @@
   },
   {
     "name": "devsecops-pro",
-    "description": "Embed security into DevOps \u2014 pipeline security gates, guardrails, and culture that ships fast and safe.",
+    "description": "Embed security into DevOps — pipeline security gates, guardrails, and culture that ships fast and safe.",
     "category": "data-and-security",
     "path": "skills/devsecops-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/devsecops-pro",
@@ -825,7 +825,7 @@
   },
   {
     "name": "ai-sdk-ui",
-    "description": "Build streaming AI user interfaces with AI SDK patterns \u2014 message rendering, tool-call displays, loading states, and optimistic updates. Use when creating chat UIs that stream model output and show agent activity.",
+    "description": "Build streaming AI user interfaces with AI SDK patterns — message rendering, tool-call displays, loading states, and optimistic updates. Use when creating chat UIs that stream model output and show agent activity.",
     "category": "ai-agents",
     "path": "skills/ai-sdk-ui",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-sdk-ui",
@@ -953,7 +953,7 @@
   },
   {
     "name": "cloudflare-pro",
-    "description": "Cloudflare guidance \u2014 DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning.",
+    "description": "Cloudflare guidance — DNS, CDN caching, WAF, Workers, Pages, Zero Trust, and edge performance tuning.",
     "category": "github-and-devops",
     "path": "skills/cloudflare-pro",
     "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cloudflare-pro",
@@ -996,6 +996,30 @@
     "description": "Manage infrastructure with Terraform safely: modules, remote state and locking, plan review, and drift control. Use when writing, reviewing, or debugging Terraform/OpenTofu configurations.",
     "category": "github-and-devops",
     "path": "skills/terraform-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "css-pro",
+    "description": "Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, reviewing, or debugging CSS.",
+    "category": "web-development",
+    "path": "skills/css-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/css-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "html-pro",
+    "description": "Professional HTML: semantic markup, accessibility, forms, SEO fundamentals, and document structure. Use when writing or reviewing HTML.",
+    "category": "web-development",
+    "path": "skills/html-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/html-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "swift-pro",
+    "description": "Professional Swift and SwiftUI development: value semantics, concurrency, protocol-oriented design, and Apple platform apps. Use when writing, reviewing, or debugging Swift code.",
+    "category": "web-development",
+    "path": "skills/swift-pro",
     "source": "original",
     "license": "MIT"
   }
