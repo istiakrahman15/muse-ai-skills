@@ -1046,5 +1046,29 @@
     "path": "skills/ruby-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "laravel-pro",
+    "description": "Laravel guidance \u2014 Eloquent ORM, routing, queues, Blade/Livewire, and deploying PHP apps well.",
+    "category": "backend-and-apis",
+    "path": "skills/laravel-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/laravel-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "mysql-pro",
+    "description": "MySQL and MariaDB expertise \u2014 InnoDB tuning, replication, and query patterns \u2014 use when building on or fixing MySQL.",
+    "category": "data-and-security",
+    "path": "skills/mysql-pro",
+    "source": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mysql-pro",
+    "license": "MIT"
+  },
+  {
+    "name": "django-pro",
+    "description": "Professional Django development: ORM query design, migrations, DRF APIs, auth, and safe deployment. Use when writing, reviewing, or debugging Django or Django REST Framework code.",
+    "category": "backend-and-apis",
+    "path": "skills/django-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
