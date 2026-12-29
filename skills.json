@@ -1094,5 +1094,29 @@
   "path": "skills/aws-pro",
   "source": "original",
   "license": "MIT"
+ },
+ {
+  "name": "spring-boot-pro",
+  "description": "Professional Spring Boot development: auto-configuration, dependency injection, Spring Data JPA, Spring Security, Actuator, configuration profiles, and production deployment. Use when writing, reviewing, or debugging Spring Boot applications.",
+  "category": "backend-and-apis",
+  "path": "skills/spring-boot-pro",
+  "source": "original",
+  "license": "MIT"
+ },
+ {
+  "name": "kafka-pro",
+  "description": "Professional Apache Kafka work: topic and partition design, idempotent producers, consumer groups and offsets, schema evolution, delivery semantics, dead-letter handling, and lag monitoring. Use when designing, reviewing, or debugging Kafka-based systems.",
+  "category": "backend-and-apis",
+  "path": "skills/kafka-pro",
+  "source": "original",
+  "license": "MIT"
+ },
+ {
+  "name": "nuxt-pro",
+  "description": "Professional Nuxt development: file-based routing, SSR and hybrid rendering, useFetch data fetching, Nitro server routes, modules, SEO, and deployment. Use when writing, reviewing, or debugging Nuxt applications.",
+  "category": "web-development",
+  "path": "skills/nuxt-pro",
+  "source": "original",
+  "license": "MIT"
  }
 ]
