@@ -1166,5 +1166,29 @@
     "path": "skills/bun-pro",
     "source": "original",
     "license": "MIT"
+  },
+  {
+    "name": "deno-pro",
+    "description": "Professional Deno development: permissions model, deno.json tasks and imports, npm and JSR dependencies, Deno Deploy, testing, and migrating Node.js code safely. Use when building, reviewing, or debugging Deno applications.",
+    "category": "backend-and-apis",
+    "path": "skills/deno-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "remix-pro",
+    "description": "Professional Remix and React Router framework development: nested routes, loaders and actions, forms and fetchers, sessions, progressive enhancement, and deployment. Use when building, reviewing, or debugging Remix applications.",
+    "category": "web-development",
+    "path": "skills/remix-pro",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "name": "electron-pro",
+    "description": "Professional Electron development: main and renderer processes, secure IPC with context isolation, preload bridges, packaging and auto-update, and native integration. Use when building, reviewing, or debugging Electron desktop applications.",
+    "category": "web-development",
+    "path": "skills/electron-pro",
+    "source": "original",
+    "license": "MIT"
   }
 ]
